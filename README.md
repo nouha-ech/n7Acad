@@ -154,7 +154,7 @@ Cette organisation garantit :
 
 ```bash
 git clone https://github.com/nouha-ech/n7Acad.git
-cd gestion-ressources
+cd n7Acad
 ```
 
 ## 2. Créer un environnement virtuel
