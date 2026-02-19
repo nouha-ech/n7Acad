@@ -1,0 +1,73 @@
+﻿ID_Cours,Titre,Matière,Professeur,Niveau,Type,Durée_Minutes,Consultations,Likes,Nombre_Avis,Note_Moyenne,Durée_Moyenne_Consultation,Date_Ajout
+7,Python - Web Scraping,Python,El Amrani Youssef,avance,cours,160,9,0,0,0.0,10.216666666666667,2026-01-06 20:43:18
+4,Python - Manipulation de Fichiers,Python,El Amrani Youssef,intermediaire,cours,90,7,3,1,3.0,20.416666666666668,2026-01-06 20:43:18
+23,Exercices SQL - Requêtes,SQL,Bennani Khadija,intermediaire,exercice,90,7,1,1,2.0,38.14285714285714,2026-01-06 20:43:18
+71,Projet Git & GitHub,Git & GitHub,Chraibi Fatima,avance,projet,170,7,1,2,3.0,33.121428571428574,2026-01-06 20:43:18
+2,Python Avancé - POO,Python,El Amrani Youssef,avance,cours,180,6,1,2,3.0,31.558333333333334,2026-01-06 20:43:18
+14,Node.js Backend,JavaScript,El Amrani Youssef,avance,cours,190,6,3,0,0.0,32.61666666666667,2026-01-06 20:43:18
+37,Linux - Gestion des Packages,Linux,Alaoui Hassan,intermediaire,cours,120,6,0,0,0.0,33.325,2026-01-06 20:43:18
+43,Sécurité Réseau,Cybersécurité,Alaoui Hassan,intermediaire,cours,130,6,5,0,0.0,29.275,2026-01-06 20:43:18
+46,Sécurité des Applications,Cybersécurité,Alaoui Hassan,intermediaire,cours,150,6,0,1,3.0,33.855555555555554,2026-01-06 20:43:18
+58,JavaScript pour le Web,Web Development,Chraibi Fatima,intermediaire,cours,140,6,2,0,0.0,24.647222222222222,2026-01-06 20:43:18
+66,Commandes Git Essentielles,Git & GitHub,Chraibi Fatima,debutant,cours,110,6,5,1,5.0,28.147222222222222,2026-01-06 20:43:18
+5,Exercices Python - Variables,Python,El Amrani Youssef,debutant,exercice,60,5,1,0,0.0,36.43,2026-01-06 20:43:18
+25,Réseaux - Introduction,Network,Bennani Khadija,debutant,cours,130,5,1,2,4.0,19.52,2026-01-06 20:43:18
+53,Machine Learning - Introduction,Data Science,Chraibi Fatima,avance,cours,160,5,2,2,2.0,19.39,2026-01-06 20:43:18
+62,Node.js & Express,Web Development,Chraibi Fatima,avance,cours,170,5,2,0,0.0,38.46333333333334,2026-01-06 20:43:18
+17,SQL pour Débutants,SQL,Bennani Khadija,debutant,cours,120,4,2,0,0.0,22.0125,2026-01-06 20:43:18
+20,Design de Bases de Données,SQL,Bennani Khadija,intermediaire,cours,160,4,2,1,5.0,37.7,2026-01-06 20:43:18
+31,Wireshark - Analyse de Paquets,Network,Bennani Khadija,avance,cours,150,4,0,0,0.0,36.645833333333336,2026-01-06 20:43:18
+33,Linux pour Débutants,Linux,Alaoui Hassan,debutant,cours,120,4,3,0,0.0,26.754166666666666,2026-01-06 20:43:18
+35,Bash Scripting,Linux,Alaoui Hassan,intermediaire,cours,150,4,1,0,0.0,29.3875,2026-01-06 20:43:18
+39,Configuration Serveur Web Linux,Linux,Alaoui Hassan,avance,cours,180,4,2,1,2.0,40.37916666666667,2026-01-06 20:43:18
+44,Tests d'Intrusion,Cybersécurité,Alaoui Hassan,avance,cours,160,4,1,1,1.0,39.75,2026-01-06 20:43:18
+45,Sécurité Web,Cybersécurité,Alaoui Hassan,avance,cours,170,4,1,2,4.5,18.679166666666667,2026-01-06 20:43:18
+47,Analyse de Malware,Cybersécurité,Alaoui Hassan,avance,cours,160,4,0,1,2.0,43.016666666666666,2026-01-06 20:43:18
+48,Projet Cybersecurity,Cybersécurité,Alaoui Hassan,avance,projet,180,4,2,0,0.0,39.416666666666664,2026-01-06 20:43:18
+64,API REST avec Node.js,Web Development,Chraibi Fatima,intermediaire,cours,140,4,0,0,0.0,44.9875,2026-01-06 20:43:18
+12,JavaScript Async/Await,JavaScript,El Amrani Youssef,avance,cours,120,3,3,2,3.0,36.794444444444444,2026-01-06 20:43:18
+13,React.js Introduction,JavaScript,El Amrani Youssef,intermediaire,cours,170,3,1,2,4.0,31.97222222222222,2026-01-06 20:43:18
+18,SQL Avancé - Jointures,SQL,Bennani Khadija,intermediaire,cours,140,3,2,0,0.0,41.66111111111111,2026-01-06 20:43:18
+22,PostgreSQL Administration,SQL,Bennani Khadija,avance,cours,170,3,2,1,3.0,26.133333333333333,2026-01-06 20:43:18
+26,Modèle OSI et TCP/IP,Network,Bennani Khadija,intermediaire,cours,140,3,1,0,0.0,38.90555555555556,2026-01-06 20:43:18
+27,Adressage IP et Subnetting,Network,Bennani Khadija,intermediaire,cours,120,3,3,1,1.0,15.305555555555555,2026-01-06 20:43:18
+28,Routage et Switching,Network,Bennani Khadija,avance,cours,170,3,1,2,4.0,25.727777777777778,2026-01-06 20:43:18
+29,Protocoles Réseau,Network,Bennani Khadija,intermediaire,cours,140,3,1,0,0.0,42.81666666666667,2026-01-06 20:43:18
+49,Introduction à la Data Science,Data Science,Chraibi Fatima,debutant,cours,120,3,1,1,1.0,24.766666666666666,2026-01-06 20:43:18
+67,Branches et Merges,Git & GitHub,Chraibi Fatima,intermediaire,cours,130,3,1,2,3.5,47.24444444444444,2026-01-06 20:43:18
+68,GitHub Basics,Git & GitHub,Chraibi Fatima,intermediaire,cours,140,3,2,1,2.0,32.733333333333334,2026-01-06 20:43:18
+8,Python - APIs REST,Python,El Amrani Youssef,avance,cours,140,2,1,0,0.0,32.166666666666664,2026-01-06 20:43:18
+9,JavaScript Fondamentaux,JavaScript,El Amrani Youssef,debutant,cours,110,2,1,0,0.0,19.741666666666667,2026-01-06 20:43:18
+10,JavaScript ES6+,JavaScript,El Amrani Youssef,intermediaire,cours,130,2,1,0,0.0,57.975,2026-01-06 20:43:18
+11,JavaScript - DOM Manipulation,JavaScript,El Amrani Youssef,intermediaire,cours,100,2,2,0,0.0,40.65,2026-01-06 20:43:18
+16,TypeScript Essentials,JavaScript,El Amrani Youssef,avance,cours,150,2,3,0,0.0,37.8,2026-01-06 20:43:18
+21,SQL - Procédures Stockées,SQL,Bennani Khadija,avance,cours,150,2,0,1,4.0,11.625,2026-01-06 20:43:18
+32,Configuration Cisco - Basics,Network,Bennani Khadija,intermediaire,cours,130,2,0,1,5.0,46.4,2026-01-06 20:43:18
+36,Administration Linux,Linux,Alaoui Hassan,intermediaire,cours,170,2,0,0,0.0,38.3,2026-01-06 20:43:18
+41,Cybersécurité pour Débutants,Cybersécurité,Alaoui Hassan,debutant,cours,110,2,1,0,0.0,60.40833333333333,2026-01-06 20:43:18
+42,Cryptographie,Cybersécurité,Alaoui Hassan,intermediaire,cours,140,2,0,0,0.0,51.333333333333336,2026-01-06 20:43:18
+51,Visualisation de Données,Data Science,Chraibi Fatima,intermediaire,cours,130,2,2,1,2.0,46.2,2026-01-06 20:43:18
+55,Projet Data Science,Data Science,Chraibi Fatima,avance,projet,180,2,1,0,0.0,27.458333333333332,2026-01-06 20:43:18
+59,Bootstrap & Responsive Design,Web Development,Chraibi Fatima,intermediaire,cours,130,2,1,1,4.0,47.666666666666664,2026-01-06 20:43:18
+63,Fullstack Project,Web Development,Chraibi Fatima,avance,projet,180,2,0,0,0.0,50.65833333333333,2026-01-06 20:43:18
+65,Introduction à Git,Git & GitHub,Chraibi Fatima,debutant,cours,100,2,2,1,1.0,12.916666666666666,2026-01-06 20:43:18
+69,Collaborer avec GitHub,Git & GitHub,Chraibi Fatima,intermediaire,cours,150,2,1,2,4.5,22.525,2026-01-06 20:43:18
+70,Git Avancé,Git & GitHub,Chraibi Fatima,avance,cours,160,2,4,0,0.0,40.608333333333334,2026-01-06 20:43:18
+6,Projet Python - Calculatrice,Python,El Amrani Youssef,intermediaire,projet,120,1,1,0,0.0,62.81666666666667,2026-01-06 20:43:18
+15,Projet JS - Todo App,JavaScript,El Amrani Youssef,intermediaire,projet,150,1,1,0,0.0,29.466666666666665,2026-01-06 20:43:18
+19,SQL - Fonctions et Agrégations,SQL,Bennani Khadija,intermediaire,cours,110,1,0,0,0.0,23.066666666666666,2026-01-06 20:43:18
+34,Commandes Linux Essentielles,Linux,Alaoui Hassan,debutant,cours,110,1,1,2,3.0,33.55,2026-01-06 20:43:18
+50,Manipulation de Données avec Pandas,Data Science,Chraibi Fatima,intermediaire,cours,140,1,1,2,3.0,53.7,2026-01-06 20:43:18
+52,Statistiques pour Data Science,Data Science,Chraibi Fatima,intermediaire,cours,140,1,2,0,0.0,35.483333333333334,2026-01-06 20:43:18
+54,Regression et Classification,Data Science,Chraibi Fatima,avance,cours,170,1,2,3,2.6666666666666665,53.766666666666666,2026-01-06 20:43:18
+56,Deep Learning avec TensorFlow,Data Science,Chraibi Fatima,avance,cours,180,1,0,2,3.5,32.083333333333336,2026-01-06 20:43:18
+57,HTML & CSS pour Débutants,Web Development,Chraibi Fatima,debutant,cours,120,1,1,0,0.0,57.63333333333333,2026-01-06 20:43:18
+60,Projet Web - Portfolio,Web Development,Chraibi Fatima,intermediaire,projet,150,1,1,0,0.0,25.016666666666666,2026-01-06 20:43:18
+72,Git Hooks & Automation,Git & GitHub,Chraibi Fatima,avance,cours,150,1,2,0,0.0,36.31666666666667,2026-01-06 20:43:18
+1,Python pour Débutants,Python,El Amrani Youssef,debutant,cours,120,0,1,1,4.0,0.0,2026-01-06 20:43:18
+3,Data Structures en Python,Python,El Amrani Youssef,intermediaire,cours,150,0,3,0,0.0,0.0,2026-01-06 20:43:18
+24,NoSQL - MongoDB,SQL,Bennani Khadija,intermediaire,cours,130,0,2,0,0.0,0.0,2026-01-06 20:43:18
+30,Sécurité Réseau,Network,Bennani Khadija,avance,cours,180,0,0,1,4.0,0.0,2026-01-06 20:43:18
+38,Linux - Services et Systemd,Linux,Alaoui Hassan,avance,cours,140,0,3,0,0.0,0.0,2026-01-06 20:43:18
+40,Linux - Surveillance et Logs,Linux,Alaoui Hassan,avance,cours,130,0,0,1,2.0,0.0,2026-01-06 20:43:18
+61,React.js pour Web,Web Development,Chraibi Fatima,avance,cours,160,0,0,1,5.0,0.0,2026-01-06 20:43:18

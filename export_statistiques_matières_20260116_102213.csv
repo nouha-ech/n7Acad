@@ -1,0 +1,11 @@
+﻿Matière,Description,Nombre_Cours,Total_Consultations,Note_Moyenne
+Python,Langage de programmation polyvalent et puissant,8,30,3.3333333333333335
+JavaScript,Langage pour le développement web,8,21,3.5
+SQL,Gestion et requêtes de bases de données,8,24,3.5
+Network,Réseaux informatiques et protocoles,8,23,3.6
+Linux,Système d'exploitation et administration,8,21,2.3333333333333335
+Cybersécurité,Sécurité informatique et hacking éthique,8,32,2.625
+Data Science,Analyse de données et machine learning,8,16,2.361111111111111
+Web Development,"HTML, CSS, frameworks web",8,21,4.5
+Git & GitHub,Gestion de versions et collaboration,8,26,3.1666666666666665
+DevOps,"CI/CD, Docker, Kubernetes",0,0,0.0
